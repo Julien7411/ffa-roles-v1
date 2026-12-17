@@ -1,0 +1,29 @@
+# FFARoles - reglages
+game:
+  random-roles: true          # true = role aleatoire a l'entree dans l'arene
+  auras: true                 # anneaux 3D permanents autour des joueurs
+  aura-max-players: 30        # nombre max de joueurs avec aura (anti-lag)
+
+kit:
+  block: COBBLESTONE          # bloc du kit (5 stacks)
+  drop-on-death: false        # false = rien ne tombe a la mort
+
+arena:
+  size: 200                   # taille de la bordure du monde (diametre en blocs)
+  border: true
+  spawn-radius: 70            # zone ou les joueurs apparaissent dans l'arene
+  reset-minutes: 5            # reinitialisation des blocs et de l'eau (0 = desactive)
+  reset-blocks-per-tick: 2000
+  generate-columns-per-tick: 40   # vitesse de /arena generate (plus bas = moins de lag)
+  generated: false            # rempli automatiquement par /arena generate
+  base-y: 64                  # idem
+
+spawn:
+  safe-radius: 16
+  teleport-on-join: true
+
+resource-pack:
+  url: ""                     # lien DIRECT vers le zip du pack (voir README)
+  mandatory: true             # true = pack obligatoire pour jouer (les admins ne sont pas expulses)
+  sha1: ""                    # laisse vide : le plugin connait deja l'empreinte de son pack
+  prompt: "Pack de textures 3D du serveur FFA (obligatoire)"

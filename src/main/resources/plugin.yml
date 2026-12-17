@@ -1,0 +1,26 @@
+name: FFARoles
+version: ${version}
+main: fr.ffaroles.FFARolesPlugin
+api-version: '1.21'
+description: Serveur FFA avec des roles et des pouvoirs en 3D
+commands:
+  role:
+    description: Choisir ou lister les roles
+    usage: /role <nom|list|off>
+    aliases: [roles]
+  setspawn:
+    description: Definit le spawn ici et construit le hub 3D
+    usage: /setspawn [air [hauteur]]
+  setarena:
+    description: Definit le centre de l'arene et la taille de la bordure
+    usage: /setarena [taille]
+  arena:
+    description: Infos et reinitialisation de l'arene
+    usage: /arena [reset|generate|kit]
+  spawn:
+    description: Retourne au spawn
+    usage: /spawn
+permissions:
+  ffaroles.admin:
+    description: Administration du plugin
+    default: op
